@@ -8,6 +8,8 @@ Run: python examples/quickstart.py
 from stellarintel import OfframpIntent, StellarIntelApiError, StellarIntelClient
 
 
+import utils.transport
+import utils.session
 def main() -> None:
     intent = OfframpIntent(
         source_asset="USDC",
